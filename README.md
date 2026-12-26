@@ -25,3 +25,4 @@ Computer Engineering student at Istanbul Gelişim University and freelance AI & 
 ## Contact
 
 [![GitHub](https://img.shields.io/badge/GitHub-0B1F3A?style=for-the-badge&logo=github&logoColor=5DCAA5)](https://github.com/Redaklisli)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0B1F3A?style=for-the-badge&logo=linkedin&logoColor=5DCAA5)](https://www.linkedin.com/in/reda-klisli-b81061250)
