@@ -2,8 +2,6 @@
 
 Computer Engineering student at Istanbul Gelişim University and freelance AI & full-stack developer, based in Istanbul.
 
-[![GitHub](https://img.shields.io/badge/GitHub-0B1F3A?style=for-the-badge&logo=github&logoColor=5DCAA5)](https://github.com/Redaklisli)
-
 ## Technologies
 
 | Area | What I use |
@@ -23,3 +21,7 @@ Computer Engineering student at Istanbul Gelişim University and freelance AI & 
 | **Backend** | ![FastAPI](https://img.shields.io/badge/FastAPI-0B1F3A?logo=fastapi&logoColor=5DCAA5) ![Pydantic](https://img.shields.io/badge/Pydantic-0B1F3A?logo=pydantic&logoColor=5DCAA5) |
 | **Frontend** | ![React](https://img.shields.io/badge/React-0B1F3A?logo=react&logoColor=5DCAA5) ![React Router](https://img.shields.io/badge/React_Router-0B1F3A?logo=reactrouter&logoColor=5DCAA5) ![Bootstrap](https://img.shields.io/badge/Bootstrap-0B1F3A?logo=bootstrap&logoColor=5DCAA5) |
 | **Workflow** | ![Git](https://img.shields.io/badge/Git-0B1F3A?logo=git&logoColor=5DCAA5) ![GitHub](https://img.shields.io/badge/GitHub-0B1F3A?logo=github&logoColor=5DCAA5) |
+
+## Contact
+
+[![GitHub](https://img.shields.io/badge/GitHub-0B1F3A?style=for-the-badge&logo=github&logoColor=5DCAA5)](https://github.com/Redaklisli)
