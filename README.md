@@ -4,7 +4,16 @@ Computer Engineering student at Istanbul Gelişim University and freelance AI & 
 
 [![GitHub](https://img.shields.io/badge/GitHub-0B1F3A?style=for-the-badge&logo=github&logoColor=5DCAA5)](https://github.com/Redaklisli)
 
-## Tools I work with
+## Technologies
+
+| Area | What I use |
+|:--|:--|
+| **Generative AI** | ![LLM Applications](https://img.shields.io/badge/LLM_Applications-0B1F3A) ![RAG](https://img.shields.io/badge/RAG-0B1F3A) ![Multi-Agent Systems](https://img.shields.io/badge/Multi--Agent_Systems-0B1F3A) ![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-0B1F3A) |
+| **Search and retrieval** | ![Embeddings](https://img.shields.io/badge/Embeddings-0B1F3A) ![Vector Search](https://img.shields.io/badge/Vector_Search-0B1F3A) ![Hybrid Search](https://img.shields.io/badge/Hybrid_Search-0B1F3A) ![Reranking](https://img.shields.io/badge/Reranking-0B1F3A) |
+| **Language and vision** | ![NLP](https://img.shields.io/badge/NLP-0B1F3A) ![Text Classification](https://img.shields.io/badge/Text_Classification-0B1F3A) ![OCR](https://img.shields.io/badge/OCR-0B1F3A) ![Image Preprocessing](https://img.shields.io/badge/Image_Preprocessing-0B1F3A) |
+| **Web** | ![REST APIs](https://img.shields.io/badge/REST_APIs-0B1F3A) ![Single-Page Apps](https://img.shields.io/badge/Single--Page_Apps-0B1F3A) ![Responsive UI](https://img.shields.io/badge/Responsive_UI-0B1F3A) |
+
+## Languages, frameworks and tools
 
 | Area | Tools |
 |:--|:--|
