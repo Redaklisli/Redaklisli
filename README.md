@@ -1,28 +1,8 @@
 <img src="assets/banner.png" alt="Reda Klisli, AI and Full-Stack Developer" width="100%">
 
-I'm a Computer Engineering student at Istanbul Gelişim University and a freelance developer based in Istanbul. I build AI systems that read, search and check documents, along with the web interfaces people use to work with them.
+Computer Engineering student at Istanbul Gelişim University and freelance AI & full-stack developer, based in Istanbul.
 
-I also write Arabic study material on AI engineering, because good technical resources in Arabic are still hard to find.
-
-## Selected work
-
-### [BİLTEK KAMU](https://github.com/Redaklisli/biltek.kamu)
-
-A multi-agent assistant for Turkish public-sector documents, built with a team for **TEKNOFEST**. It reads an uploaded document, identifies its type, finds the relevant legislation, suggests the right department and validates the result. It can also draft an official reply on request.
-
-`Python` `FastAPI` `PaddleOCR` `BERTurk` `Chroma` `BM25` `CrossEncoder`
-
-### [AI Engineering in Arabic](https://github.com/Redaklisli/ai-engineering-arabic)
-
-48 illustrated lessons in Arabic covering all 10 chapters of Chip Huyen's *AI Engineering*, with an English–Arabic glossary. These are unofficial study notes that sit alongside the original book.
-
-`LLMs` `RAG` `Agents` `Finetuning` `Evaluation`
-
-### [Engipi](https://github.com/Redaklisli/Engipi-site)
-
-A multi-page website front end built in React.
-
-`React` `React Router` `Bootstrap`
+[![GitHub](https://img.shields.io/badge/GitHub-0B1F3A?style=for-the-badge&logo=github&logoColor=5DCAA5)](https://github.com/Redaklisli)
 
 ## Tools I work with
 
@@ -34,10 +14,3 @@ A multi-page website front end built in React.
 | **Backend** | ![FastAPI](https://img.shields.io/badge/FastAPI-0B1F3A?logo=fastapi&logoColor=5DCAA5) ![Pydantic](https://img.shields.io/badge/Pydantic-0B1F3A?logo=pydantic&logoColor=5DCAA5) |
 | **Frontend** | ![React](https://img.shields.io/badge/React-0B1F3A?logo=react&logoColor=5DCAA5) ![React Router](https://img.shields.io/badge/React_Router-0B1F3A?logo=reactrouter&logoColor=5DCAA5) ![Bootstrap](https://img.shields.io/badge/Bootstrap-0B1F3A?logo=bootstrap&logoColor=5DCAA5) |
 | **Workflow** | ![Git](https://img.shields.io/badge/Git-0B1F3A?logo=git&logoColor=5DCAA5) ![GitHub](https://img.shields.io/badge/GitHub-0B1F3A?logo=github&logoColor=5DCAA5) |
-
-## Background
-
-- **Education:** Computer Engineering, Istanbul Gelişim University
-- **Work:** Freelance AI and full-stack development
-- **Competition:** TEKNOFEST, with the BİLTEK KAMU team
-- **Working languages:** Arabic, Turkish, English
