@@ -1,86 +1,93 @@
 <img src="assets/banner.svg" alt="Reda Klisli, AI and Full-Stack Developer" width="100%">
-
-Computer Engineering student at Istanbul Gelişim University and freelance AI & full-stack developer, based in Istanbul.
-
-**Open to freelance projects and internships.**
-
-## Technologies
-
-<details open>
-<summary><b>Generative AI</b></summary>
-
-![LLM Applications](https://img.shields.io/badge/LLM_Applications-185FA5) ![RAG](https://img.shields.io/badge/RAG-185FA5) ![Multi-Agent Systems](https://img.shields.io/badge/Multi--Agent_Systems-185FA5) ![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-185FA5)
-
-</details>
-
-<details open>
-<summary><b>Search and retrieval</b></summary>
-
-![Embeddings](https://img.shields.io/badge/Embeddings-185FA5) ![Vector Search](https://img.shields.io/badge/Vector_Search-185FA5) ![Hybrid Search](https://img.shields.io/badge/Hybrid_Search-185FA5) ![Reranking](https://img.shields.io/badge/Reranking-185FA5)
-
-</details>
-
-<details open>
-<summary><b>Language and vision</b></summary>
-
-![NLP](https://img.shields.io/badge/NLP-185FA5) ![Text Classification](https://img.shields.io/badge/Text_Classification-185FA5) ![OCR](https://img.shields.io/badge/OCR-185FA5) ![Image Preprocessing](https://img.shields.io/badge/Image_Preprocessing-185FA5)
-
-</details>
-
-<details open>
-<summary><b>Web</b></summary>
-
-![REST APIs](https://img.shields.io/badge/REST_APIs-185FA5) ![Single-Page Apps](https://img.shields.io/badge/Single--Page_Apps-185FA5) ![Responsive UI](https://img.shields.io/badge/Responsive_UI-185FA5)
-
-</details>
-
-## Languages, frameworks and tools
-
-<details open>
-<summary><b>Languages</b></summary>
-
-![Python](https://img.shields.io/badge/Python-185FA5?logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-185FA5?logo=javascript&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-185FA5?logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-185FA5?logo=css&logoColor=white)
-
-</details>
-
-<details open>
-<summary><b>LLM apps and retrieval</b></summary>
-
-![LangChain](https://img.shields.io/badge/LangChain-185FA5?logo=langchain&logoColor=white) ![Ollama](https://img.shields.io/badge/Ollama-185FA5?logo=ollama&logoColor=white) ![Chroma](https://img.shields.io/badge/Chroma-185FA5) ![BM25](https://img.shields.io/badge/BM25-185FA5) ![Sentence Transformers](https://img.shields.io/badge/Sentence_Transformers-185FA5)
-
-</details>
-
-<details open>
-<summary><b>Machine learning and vision</b></summary>
-
-![PyTorch](https://img.shields.io/badge/PyTorch-185FA5?logo=pytorch&logoColor=white) ![Transformers](https://img.shields.io/badge/Transformers-185FA5?logo=huggingface&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-185FA5?logo=opencv&logoColor=white) ![PaddleOCR](https://img.shields.io/badge/PaddleOCR-185FA5?logo=paddlepaddle&logoColor=white)
-
-</details>
-
-<details open>
-<summary><b>Backend</b></summary>
-
-![FastAPI](https://img.shields.io/badge/FastAPI-185FA5?logo=fastapi&logoColor=white) ![Pydantic](https://img.shields.io/badge/Pydantic-185FA5?logo=pydantic&logoColor=white)
-
-</details>
-
-<details open>
-<summary><b>Frontend</b></summary>
-
-![React](https://img.shields.io/badge/React-185FA5?logo=react&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-185FA5?logo=reactrouter&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-185FA5?logo=bootstrap&logoColor=white)
-
-</details>
-
-<details open>
-<summary><b>Workflow</b></summary>
-
-![Git](https://img.shields.io/badge/Git-185FA5?logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-185FA5?logo=github&logoColor=white)
-
-</details>
-
+ 
+<div align="center">
+ 
+**Computer Engineering student at Istanbul Gelişim University · AI & full-stack developer · Istanbul**
+ 
+Open to freelance projects and internships
+ 
+</div>
+ 
+## Focus areas
+ 
+| | |
+|---|---|
+| **Generative AI** | LLM applications · RAG · Multi-agent systems · Prompt engineering |
+| **Search and retrieval** | Embeddings · Vector search · Hybrid search · Reranking |
+| **Language and vision** | NLP · Text classification · OCR · Image preprocessing |
+| **Web** | REST APIs · Single-page apps · Responsive UI |
+ 
+## Selected work
+ 
+<table>
+<tr>
+<td width="33%" valign="top">
+ 
+**BİLTEK KAMU**<br>
+<sub>TEKNOFEST 2026 finalist</sub><br><br>
+Local RAG assistant for Turkish public law: hybrid search, reranking and five specialised agents.
+ 
+</td>
+<td width="33%" valign="top">
+ 
+**ENGPI**<br>
+<sub>[engpi.org](https://engpi.org)</sub><br><br>
+Production website built and deployed end to end.
+ 
+</td>
+<td width="33%" valign="top">
+ 
+**AI Engineering in Arabic**<br>
+<sub>[Open on GitHub](https://github.com/Redaklisli/ai-engineering-arabic)</sub><br><br>
+48 study lessons and a 700+ term glossary based on Chip Huyen's book.
+ 
+</td>
+</tr>
+</table>
+ 
+## Tech stack
+ 
+<div align="center">
+ 
+<table>
+<tr>
+<td align="center" width="110"><img src="https://cdn.simpleicons.org/python/2F8FD8" width="40" height="40" alt="Python"><br><sub>Python</sub></td>
+<td align="center" width="110"><img src="https://cdn.simpleicons.org/javascript/2F8FD8" width="40" height="40" alt="JavaScript"><br><sub>JavaScript</sub></td>
+<td align="center" width="110"><img src="https://cdn.simpleicons.org/html5/2F8FD8" width="40" height="40" alt="HTML5"><br><sub>HTML5</sub></td>
+<td align="center" width="110"><img src="https://cdn.simpleicons.org/css3/2F8FD8" width="40" height="40" alt="CSS3"><br><sub>CSS3</sub></td>
+<td align="center" width="110"><img src="https://cdn.simpleicons.org/git/2F8FD8" width="40" height="40" alt="Git"><br><sub>Git</sub></td>
+<td align="center" width="110"><img src="https://cdn.simpleicons.org/github/2F8FD8" width="40" height="40" alt="GitHub"><br><sub>GitHub</sub></td>
+</tr>
+<tr>
+<td align="center"><img src="https://cdn.simpleicons.org/langchain/2F8FD8" width="40" height="40" alt="LangChain"><br><sub>LangChain</sub></td>
+<td align="center"><img src="https://cdn.simpleicons.org/ollama/2F8FD8" width="40" height="40" alt="Ollama"><br><sub>Ollama</sub></td>
+<td align="center"><img src="https://cdn.simpleicons.org/pytorch/2F8FD8" width="40" height="40" alt="PyTorch"><br><sub>PyTorch</sub></td>
+<td align="center"><img src="https://cdn.simpleicons.org/huggingface/2F8FD8" width="40" height="40" alt="Hugging Face"><br><sub>Transformers</sub></td>
+<td align="center"><img src="https://cdn.simpleicons.org/opencv/2F8FD8" width="40" height="40" alt="OpenCV"><br><sub>OpenCV</sub></td>
+<td align="center"><img src="https://cdn.simpleicons.org/paddlepaddle/2F8FD8" width="40" height="40" alt="PaddleOCR"><br><sub>PaddleOCR</sub></td>
+</tr>
+<tr>
+<td align="center"><img src="https://cdn.simpleicons.org/fastapi/2F8FD8" width="40" height="40" alt="FastAPI"><br><sub>FastAPI</sub></td>
+<td align="center"><img src="https://cdn.simpleicons.org/pydantic/2F8FD8" width="40" height="40" alt="Pydantic"><br><sub>Pydantic</sub></td>
+<td align="center"><img src="https://cdn.simpleicons.org/react/2F8FD8" width="40" height="40" alt="React"><br><sub>React</sub></td>
+<td align="center"><img src="https://cdn.simpleicons.org/reactrouter/2F8FD8" width="40" height="40" alt="React Router"><br><sub>React Router</sub></td>
+<td align="center"><img src="https://cdn.simpleicons.org/bootstrap/2F8FD8" width="40" height="40" alt="Bootstrap"><br><sub>Bootstrap</sub></td>
+<td align="center"><img src="https://cdn.simpleicons.org/sqlite/2F8FD8" width="40" height="40" alt="SQL"><br><sub>SQL</sub></td>
+</tr>
+</table>
+ 
+<sub>Also: ChromaDB · BM25 · Sentence Transformers</sub>
+ 
+</div>
+ 
 ## Contact
-
+ 
+<div align="center">
+ 
 [![GitHub](https://img.shields.io/badge/GitHub-185FA5?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Redaklisli)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-185FA5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/reda-klisli-b81061250)
 [![Email](https://img.shields.io/badge/Email-185FA5?style=for-the-badge&logo=gmail&logoColor=white)](mailto:reda.klisli.18@gmail.com)
 [![Instagram](https://img.shields.io/badge/Instagram-185FA5?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/reda_klisli)
+ 
+</div>
+ 
